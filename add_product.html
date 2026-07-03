@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Product - TechZetc Ecommerce Tutorial</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<section class="admin-header">
+
+<header class="admin-top-navbar">
+
+  <div class="profile-btn">
+    <a href="profile.html">
+      <i class="fa-solid fa-user"></i>
+    </a>
+  </div>
+
+  <div class="logo">
+    <h2>TechZetc Ecommerce Tutorial - Admin</h2>
+  </div>
+
+  <div class="cart-btn">
+    <a href="admin-cart.html">
+      <i class="fa-solid fa-cart-shopping"></i>
+    </a>
+  </div>
+
+</header>
+
+<nav class="admin-nav">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="admin-shop.html">Manage Products</a>
+  <a href="add_product.html">Add Product</a>
+  <a href="admin-cart.html">Orders Received</a>
+  <a href="user-details.html">User Details</a>
+  <a href="index.html" onclick="logout()">Logout</a>
+</nav>
+
+</section>
+
+<main class="admin-page">
+
+<section class="admin-title section-p1">
+  <h2>Add New Product</h2>
+  <p>Add products to your Organic Foods Store.</p>
+</section>
+
+<section id="addProduct">
+
+<form id="productForm" onsubmit="addproduct(event)">
+
+<label>Product Name</label>
+<input type="text" name="product_name" placeholder="Enter Product Name">
+
+<label>Price</label>
+<input type="number" name="price" placeholder="Enter Product Price">
+
+<label>Category</label>
+<select>
+  <option>Jeans</option>
+  <option>Shirts</option>
+  <option>Tops</option>
+</select>
+
+<label>Description</label>
+<textarea name="description" rows="5" placeholder="Enter Product Description"></textarea>
+
+<label>Product Image</label>
+<input type="file">
+
+<button type="submit">
+  Add Product
+</button>
+
+</form>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>
+
